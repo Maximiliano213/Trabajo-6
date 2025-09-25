@@ -17,4 +17,5 @@ La temática fue elegida porque los videojuegos son una forma popular de entrete
 ## 🚀 Cómo visualizar el proyecto
 1. Clonar el repositorio en GitHub.  
 2. Abrir `index.html` en cualquier navegador.  
-3. También disponible en **GitHub Pages**: [enlace aquí](https://tuusuario.github.io/TP6-tabla-nombre/)  
+3. También disponible en **GitHub Pages**: https://github.com/Maximiliano213/Trabajo-6.git  
+
