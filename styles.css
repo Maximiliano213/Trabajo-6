@@ -1,0 +1,57 @@
+/* Fuente gamer */
+body {
+  font-family: 'Press Start 2P', cursive;
+  margin: 0;
+  padding: 0;
+  background: #111;
+  color: #eee;
+}
+
+header, footer {
+  background: #ff003c;
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+/* Tabla estilo gamer */
+table {
+  width: 85%;
+  margin: 2rem auto;
+  border-collapse: collapse;
+  box-shadow: 0 0 15px rgba(255,0,60,0.6);
+}
+
+caption {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: #00ffcc;
+}
+
+th, td {
+  border: 2px solid #ff003c;
+  padding: 14px;
+  text-align: center;
+}
+
+thead th {
+  background-color: #222;
+  color: #00ffcc;
+}
+
+tbody tr:nth-child(odd) {
+  background-color: #1a1a1a;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #333;
+}
+
+tbody td {
+  color: #fff;
+}
